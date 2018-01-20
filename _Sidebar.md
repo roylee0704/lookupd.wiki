@@ -1,3 +1,3 @@
-### References
+### Appendix
 
-- https://github.com/roylee0704/lookupd/wiki/References
+- [references](https://github.com/roylee0704/lookupd/wiki/References)
